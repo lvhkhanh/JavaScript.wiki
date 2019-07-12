@@ -1,5 +1,9 @@
 Welcome to the JavaScript wiki!
 
+New npm project
+
+`npm init`
+
 Convert ES6 `let`,`const`, string literal in template backtick `${name}` to ES5
 
 `npm install babel-cli`
