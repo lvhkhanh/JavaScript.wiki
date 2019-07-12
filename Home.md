@@ -10,6 +10,14 @@ Convert ES6 `let`,`const`, string literal in template backtick `${name}` to ES5
 
 `npm install babel-preset-env`
 
+`.babelrc`
+
+`
+{
+    "presets": ["env"]
+}
+`
+
 `npm run build`
 
 `package.json`
