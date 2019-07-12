@@ -23,3 +23,12 @@ Convert ES6 `let`,`const`, string literal in template backtick `${name}` to ES5
 `package.json`
 
 `"build": "babel src -d lib"`
+
+
+`module.exports = ModuleName;`
+
+`const ModuleName = require('path/to/ModuleName');`
+
+`export default ModuleName;`
+
+`import ModuleName from 'path/to/ModuleName';`
