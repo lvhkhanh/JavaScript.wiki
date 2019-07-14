@@ -34,3 +34,7 @@ Convert ES6 `let`,`const`, string literal in template backtick `${name}` to ES5
 `import ModuleName from 'path/to/ModuleName';`
 
 [Modern JavaScript: ES6 and beyond!](https://vueschool.io/courses/modern-javascript-es6-and-beyond)
+
+Online Code Editor
+
+[CodeSandbox](https://codesandbox.io/)
